@@ -1,0 +1,22 @@
+{
+  "name": "mini-bitcoin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abed-37h/mini-bitcoin.git"
+  },
+  "keywords": [],
+  "author": "Abdurrahman Al-Hariri",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/abed-37h/mini-bitcoin/issues"
+  },
+  "homepage": "https://github.com/abed-37h/mini-bitcoin#readme"
+}
