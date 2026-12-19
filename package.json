@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/abed-37h/mini-bitcoin/issues"
   },
-  "homepage": "https://github.com/abed-37h/mini-bitcoin#readme"
+  "homepage": "https://github.com/abed-37h/mini-bitcoin#readme",
+  "dependencies": {
+    "elliptic": "^6.6.1"
+  }
 }
